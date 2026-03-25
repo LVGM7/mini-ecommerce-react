@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fff1f2;
+  color: #333;
+}
+
+.container {
+  padding: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #ec4899;
+}
+
+.filters {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.input {
+  padding: 10px 12px;
+  border-radius: 20px;
+  border: 1px solid #fbcfe8;
+  background: white;
+  outline: none;
+  min-width: 180px;
+  transition: 0.2s;
+}
+
+.input:focus {
+  border-color: #ec4899;
+  box-shadow: 0 0 0 2px #fbcfe8;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: white;
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: 1px solid #fbcfe8;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 12px;
+  border: 1px solid #fbcfe8;
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 15px rgba(236, 72, 153, 0.2);
+}
+
+.card-img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.card h3 {
+  font-size: 15px;
+  margin: 10px 0;
+  min-height: 40px;
+}
+
+.price {
+  text-decoration: line-through;
+  color: #aaa;
+  font-size: 13px;
+}
+
+.discounted {
+  font-weight: bold;
+  color: #db2777;
+  font-size: 16px;
+}
+
+.discount {
+  background: #fce7f3;
+  color: #be185d;
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 10px;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.rating {
+  font-size: 13px;
+  margin-top: 5px;
+  color: #f59e0b;
+}
+
+.status {
+  text-align: center;
+  margin-top: 50px;
+}
